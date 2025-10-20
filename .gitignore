@@ -1,0 +1,79 @@
+# WordPress Core Files
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade/
+/wp-content/uploads/
+/wp-content/ai1wm-backups/
+
+# WordPress Core Files (root)
+index.php
+license.txt
+readme.html
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config-sample.php
+wp-config.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+/wp-*.php
+
+# All plugins except yours (replace 'your-plugin-name' with actual plugin folder name)
+/wp-content/plugins/*
+!/wp-content/plugins/nextdestina-booking/
+!/wp-content/plugins/nextdestina-core/
+
+# All themes except yours (replace 'your-theme-name' with actual theme folder name)
+/wp-content/themes/*
+!/wp-content/themes/nextdestina/
+
+# Keep directory structure
+!.gitkeep
+
+# Environment & Config
+.htaccess
+.env
+.env.*
+wp-config.php
+wp-config-local.php
+
+# Database
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+error_log
+debug.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log
+
+# Composer
+/vendor/
+
+# Backup files
+*.bak
+*.swp
+*~

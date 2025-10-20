@@ -1,0 +1,1211 @@
+# Copyright (C) 2025 bug-finder
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nextdestina 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/nextdestina\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-08-20T10:22:50+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nextdestina\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Nextdestina"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://wp-nextdestina.bugfinder.app/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Nextdestina – A complete agency-based tour and travel booking WordPress Theme"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "bug-finder"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://themeforest.net/user/bug-finder/portfolio"
+msgstr ""
+
+#: 404.php:19
+msgid "Opps! Something Went Wrong."
+msgstr ""
+
+#: 404.php:20
+#: inc/kirki-customizer.php:693
+msgid "Back To Home"
+msgstr ""
+
+#: 404.php:21
+msgid "The link you’re trying to access is probably broken, or the page has been removed."
+msgstr ""
+
+#: 404.php:24
+msgid "Error 404"
+msgstr ""
+
+#: archive-tour.php:19
+#: functions.php:291
+msgid "Search"
+msgstr ""
+
+#: archive-tour.php:20
+msgid "Search tours..."
+msgstr ""
+
+#: archive-tour.php:26
+msgid "Tour Type"
+msgstr ""
+
+#: archive-tour.php:57
+msgid "Duration"
+msgstr ""
+
+#: archive-tour.php:86
+msgid "Destination"
+msgstr ""
+
+#: archive-tour.php:100
+msgid "Price"
+msgstr ""
+
+#: archive-tour.php:123
+msgid "«"
+msgstr ""
+
+#: archive-tour.php:124
+msgid "»"
+msgstr ""
+
+#: archive-tour.php:129
+msgid "Sorry, no tours were found. Please try again."
+msgstr ""
+
+#: comments.php:26
+msgid " Comments"
+msgstr ""
+
+#: comments.php:26
+msgid " Comment "
+msgstr ""
+
+#: comments.php:68
+msgid "Your Name"
+msgstr ""
+
+#: comments.php:69
+msgid "Your Email"
+msgstr ""
+
+#: comments.php:70
+msgid "Your Website"
+msgstr ""
+
+#: comments.php:80
+msgid "Write your Message here"
+msgstr ""
+
+#: comments.php:81
+#: comments.php:98
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:85
+msgid "You must be"
+msgstr ""
+
+#: comments.php:85
+msgid "logged in"
+msgstr ""
+
+#: comments.php:85
+msgid "to post a comment."
+msgstr ""
+
+#: comments.php:90
+msgid "Logged in as"
+msgstr ""
+
+#: comments.php:90
+msgid "Log out of this account"
+msgstr ""
+
+#: comments.php:90
+msgid "Log out?"
+msgstr ""
+
+#: comments.php:95
+msgid "Leave a Comment"
+msgstr ""
+
+#: comments.php:96
+#, php-format
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: comments.php:97
+msgid "Cancel reply"
+msgstr ""
+
+#: functions.php:48
+msgid "Main Menu"
+msgstr ""
+
+#: functions.php:49
+msgid "Service Menu"
+msgstr ""
+
+#: functions.php:50
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:343
+#: inc/add_plugin.php:28
+msgid "Nextdestina Core"
+msgstr ""
+
+#: functions.php:350
+#: inc/add_plugin.php:35
+msgid "Nextdestina Booking"
+msgstr ""
+
+#: functions.php:357
+#: inc/add_plugin.php:42
+msgid "Elementor Page Builder"
+msgstr ""
+
+#: functions.php:367
+#: inc/add_plugin.php:52
+msgid "WP Classic Editor"
+msgstr ""
+
+#: functions.php:372
+#: inc/add_plugin.php:57
+msgid "Contact Form 7"
+msgstr ""
+
+#: functions.php:377
+#: inc/add_plugin.php:62
+msgid "One Click Demo Import"
+msgstr ""
+
+#: functions.php:382
+#: inc/add_plugin.php:67
+msgid "Kirki Customizer Framework"
+msgstr ""
+
+#: functions.php:387
+#: inc/add_plugin.php:72
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: functions.php:392
+#: inc/add_plugin.php:77
+msgid "WP Mail SMTP"
+msgstr ""
+
+#: inc/add_plugin.php:47
+msgid "Secure Custom Fields"
+msgstr ""
+
+#: inc/add_plugin.php:93
+#: inc/class-tgm-plugin-activation.php:302
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/add_plugin.php:94
+#: inc/class-tgm-plugin-activation.php:303
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/add_plugin.php:95
+#: inc/class-tgm-plugin-activation.php:305
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/add_plugin.php:96
+#: inc/class-tgm-plugin-activation.php:307
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/add_plugin.php:97
+#: inc/class-tgm-plugin-activation.php:308
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:98
+#: inc/class-tgm-plugin-activation.php:309
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:103
+#: inc/class-tgm-plugin-activation.php:315
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:108
+#: inc/class-tgm-plugin-activation.php:321
+#, php-format
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:113
+#: inc/class-tgm-plugin-activation.php:327
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:118
+#: inc/class-tgm-plugin-activation.php:333
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/add_plugin.php:123
+#: inc/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:128
+#: inc/class-tgm-plugin-activation.php:345
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:133
+#: inc/class-tgm-plugin-activation.php:350
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:138
+#: inc/class-tgm-plugin-activation.php:355
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/add_plugin.php:143
+#: inc/class-tgm-plugin-activation.php:360
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/add_plugin.php:144
+#: inc/class-tgm-plugin-activation.php:362
+#: inc/class-tgm-plugin-activation.php:3218
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/add_plugin.php:145
+#: inc/class-tgm-plugin-activation.php:363
+#: inc/class-tgm-plugin-activation.php:3011
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/add_plugin.php:146
+#: inc/class-tgm-plugin-activation.php:365
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/add_plugin.php:147
+#: inc/class-tgm-plugin-activation.php:367
+#, php-format
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/add_plugin.php:148
+#: inc/class-tgm-plugin-activation.php:369
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/add_plugin.php:149
+#: inc/class-tgm-plugin-activation.php:370
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/add_plugin.php:150
+#: inc/class-tgm-plugin-activation.php:371
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/add_plugin.php:151
+#: inc/class-tgm-plugin-activation.php:372
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/class-navwalker.php:366
+msgid "Home"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:361
+#: inc/class-tgm-plugin-activation.php:886
+#: inc/class-tgm-plugin-activation.php:2592
+#: inc/class-tgm-plugin-activation.php:3639
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:575
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:576
+msgid "Update Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:693
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:993
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:993
+#: inc/class-tgm-plugin-activation.php:996
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:996
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:1180
+#: inc/class-tgm-plugin-activation.php:3007
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/class-tgm-plugin-activation.php:2041
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2332
+msgid "Required"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2335
+msgid "Recommended"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2351
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2354
+msgid "External Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2357
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2374
+msgid "Not Installed"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2378
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2380
+msgid "Active"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2386
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2389
+msgid "Requires Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2392
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/class-tgm-plugin-activation.php:2401
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2447
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2451
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2455
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/class-tgm-plugin-activation.php:2459
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-tgm-plugin-activation.php:2541
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2549
+msgid "Installed version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2557
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2569
+msgid "Available version:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2592
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2606
+msgid "Plugin"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2607
+msgid "Source"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2608
+msgid "Type"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2612
+msgid "Version"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2613
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2662
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2667
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/class-tgm-plugin-activation.php:2673
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2743
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2776
+msgid "Install"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2782
+msgid "Update"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2785
+msgid "Activate"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2816
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2818
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2859
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2861
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2967
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:2993
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3217
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3557
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/class-tgm-plugin-activation.php:3560
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3562
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3566
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/class-tgm-plugin-activation.php:3568
+#: inc/class-tgm-plugin-activation.php:3576
+#, php-format
+msgid "%1$s done."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3569
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3571
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3574
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/class-tgm-plugin-activation.php:3577
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/class-tgm-plugin-activation.php:3579
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/common/nextdestina-breadcrumb.php:37
+#: inc/common/nextdestina-breadcrumb.php:41
+#: inc/kirki-customizer.php:438
+msgid "Blog"
+msgstr ""
+
+#: inc/common/nextdestina-breadcrumb.php:54
+#: inc/common/nextdestina-breadcrumb.php:63
+msgid "Shop"
+msgstr ""
+
+#: inc/common/nextdestina-breadcrumb.php:57
+msgid "Search Results for : "
+msgstr ""
+
+#: inc/common/nextdestina-breadcrumb.php:60
+msgid "Page not Found"
+msgstr ""
+
+#: inc/common/nextdestina-scripts.php:73
+msgid "Select Gallery Images"
+msgstr ""
+
+#: inc/common/nextdestina-scripts.php:74
+msgid "Use These Images"
+msgstr ""
+
+#. Translators: If there are characters in your language that are not supported by chosen font(s), translate this to 'off'. Do not translate into your own language.
+#: inc/common/nextdestina-scripts.php:91
+msgctxt "Google font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/common/nextdestina-widgets.php:14
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/common/nextdestina-widgets.php:16
+msgid "Set Your Blog Widget"
+msgstr ""
+
+#: inc/common/nextdestina-widgets.php:30
+#, php-format
+msgid "Footer %1$s"
+msgstr ""
+
+#: inc/common/nextdestina-widgets.php:32
+#, php-format
+msgid "Footer column %1$s"
+msgstr ""
+
+#: inc/common/nextdestina-widgets.php:46
+#: inc/common/nextdestina-widgets.php:48
+#, php-format
+msgid "Footer Style 2 : %1$s"
+msgstr ""
+
+#: inc/kirki-customizer.php:21
+msgid "Nextdestina Customizer"
+msgstr ""
+
+#: inc/kirki-customizer.php:28
+msgid "Header Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:36
+msgid "Breadcrumb Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:44
+msgid "Blog Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:52
+msgid "Footer Settings"
+msgstr ""
+
+#: inc/kirki-customizer.php:60
+msgid "404 Page"
+msgstr ""
+
+#: inc/kirki-customizer.php:68
+msgid "Color Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:76
+msgid "Global Setting"
+msgstr ""
+
+#: inc/kirki-customizer.php:94
+msgid "Select Header Style"
+msgstr ""
+
+#: inc/kirki-customizer.php:96
+#: inc/kirki-customizer.php:494
+msgid "Select an option..."
+msgstr ""
+
+#: inc/kirki-customizer.php:109
+msgid "Favicon"
+msgstr ""
+
+#: inc/kirki-customizer.php:110
+msgid "Upload Your Favicon"
+msgstr ""
+
+#: inc/kirki-customizer.php:118
+msgid "Header Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:119
+#: inc/kirki-customizer.php:508
+msgid "Upload Your Logo."
+msgstr ""
+
+#: inc/kirki-customizer.php:127
+msgid "Topbar Switcher"
+msgstr ""
+
+#: inc/kirki-customizer.php:132
+#: inc/kirki-customizer.php:213
+#: inc/kirki-customizer.php:260
+#: inc/kirki-customizer.php:334
+#: inc/kirki-customizer.php:347
+#: inc/kirki-customizer.php:369
+#: inc/kirki-customizer.php:382
+#: inc/kirki-customizer.php:395
+#: inc/kirki-customizer.php:407
+#: inc/kirki-customizer.php:419
+#: inc/kirki-customizer.php:467
+#: inc/kirki-customizer.php:536
+#: inc/kirki-customizer.php:572
+#: inc/kirki-customizer.php:766
+msgid "Enable"
+msgstr ""
+
+#: inc/kirki-customizer.php:133
+#: inc/kirki-customizer.php:214
+#: inc/kirki-customizer.php:261
+#: inc/kirki-customizer.php:335
+#: inc/kirki-customizer.php:348
+#: inc/kirki-customizer.php:370
+#: inc/kirki-customizer.php:383
+#: inc/kirki-customizer.php:396
+#: inc/kirki-customizer.php:408
+#: inc/kirki-customizer.php:420
+#: inc/kirki-customizer.php:468
+#: inc/kirki-customizer.php:537
+#: inc/kirki-customizer.php:573
+#: inc/kirki-customizer.php:767
+msgid "Disable"
+msgstr ""
+
+#: inc/kirki-customizer.php:141
+msgid "Phone Number"
+msgstr ""
+
+#: inc/kirki-customizer.php:143
+msgid "234-567899"
+msgstr ""
+
+#: inc/kirki-customizer.php:158
+msgid "Mail ID"
+msgstr ""
+
+#: inc/kirki-customizer.php:160
+msgid "info@nextdestina.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:175
+msgid "Address"
+msgstr ""
+
+#: inc/kirki-customizer.php:177
+msgid "Moon ave, New York, 2020 NY US"
+msgstr ""
+
+#: inc/kirki-customizer.php:192
+msgid "Address URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:194
+msgid "https://goo.gl/maps/qzqY2PAcQwUz1BYN9"
+msgstr ""
+
+#: inc/kirki-customizer.php:208
+msgid "Signup Button Switcher"
+msgstr ""
+
+#: inc/kirki-customizer.php:222
+#: inc/kirki-customizer.php:269
+msgid "Button Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:224
+#: template-parts/header/header-1.php:15
+#: template-parts/header/header-1.php:70
+#: template-parts/header/header-2.php:15
+#: template-parts/header/header-2.php:71
+msgid "Sign Up"
+msgstr ""
+
+#: inc/kirki-customizer.php:238
+#: inc/kirki-customizer.php:285
+msgid "Button URL"
+msgstr ""
+
+#: inc/kirki-customizer.php:240
+#: inc/kirki-customizer.php:287
+#: inc/template-helper.php:127
+#: inc/template-helper.php:128
+#: inc/template-helper.php:129
+#: inc/template-helper.php:130
+#: inc/template-helper.php:131
+#: inc/template-helper.php:159
+#: inc/template-helper.php:160
+#: inc/template-helper.php:161
+#: inc/template-helper.php:162
+#: inc/template-helper.php:163
+#: template-parts/header/header-1.php:16
+#: template-parts/header/header-1.php:18
+#: template-parts/header/header-2.php:16
+#: template-parts/header/header-2.php:18
+msgid "#"
+msgstr ""
+
+#: inc/kirki-customizer.php:255
+msgid "Signin Button Switcher"
+msgstr ""
+
+#: inc/kirki-customizer.php:271
+#: template-parts/header/header-1.php:17
+#: template-parts/header/header-1.php:73
+#: template-parts/header/header-2.php:17
+#: template-parts/header/header-2.php:74
+msgid "Sign In"
+msgstr ""
+
+#: inc/kirki-customizer.php:311
+#: inc/kirki-customizer.php:312
+msgid "Breadcrumb Background Image"
+msgstr ""
+
+#: inc/kirki-customizer.php:319
+msgid "Breadcrumb BG Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:320
+msgid "This is a Breadcrumb bg color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:329
+msgid "Breadcrumb Info switch"
+msgstr ""
+
+#: inc/kirki-customizer.php:342
+msgid "Breadcrumb Hide"
+msgstr ""
+
+#: inc/kirki-customizer.php:364
+msgid "Blog BTN On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:377
+msgid "Blog Category Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:390
+msgid "Blog Author Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:402
+msgid "Blog Date Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:414
+msgid "Blog Comments Meta On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:427
+msgid "Blog Button text"
+msgstr ""
+
+#: inc/kirki-customizer.php:429
+#: template-parts/content-audio.php:69
+#: template-parts/content-gallery.php:134
+#: template-parts/content-image.php:64
+#: template-parts/content-video.php:81
+#: template-parts/content.php:64
+msgid "Read More"
+msgstr ""
+
+#: inc/kirki-customizer.php:436
+msgid "Blog Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:445
+msgid "Blog Details Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:447
+msgid "Blog Details"
+msgstr ""
+
+#: inc/kirki-customizer.php:462
+msgid "Enable Newsletter Section"
+msgstr ""
+
+#: inc/kirki-customizer.php:474
+msgid "Newsletter Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:476
+msgid "Get Every Tour & Package Updates"
+msgstr ""
+
+#: inc/kirki-customizer.php:482
+msgid "Newsletter Description"
+msgstr ""
+
+#: inc/kirki-customizer.php:484
+msgid "Embark on an unforgettable journey with us. Whether youre dreaming of pristine beaches, cultural experiences."
+msgstr ""
+
+#: inc/kirki-customizer.php:491
+msgid "Choose Footer Style"
+msgstr ""
+
+#: inc/kirki-customizer.php:507
+msgid "Footer Logo"
+msgstr ""
+
+#: inc/kirki-customizer.php:516
+#: inc/kirki-customizer.php:517
+msgid "Footer Background Image."
+msgstr ""
+
+#: inc/kirki-customizer.php:531
+msgid "Footer Open Hour Text Switcher"
+msgstr ""
+
+#: inc/kirki-customizer.php:551
+msgid "Open Hour"
+msgstr ""
+
+#: inc/kirki-customizer.php:553
+msgid "9.00 AM to 10.30 PM (Sat to Thu)"
+msgstr ""
+
+#: inc/kirki-customizer.php:567
+msgid "Footer Social Switcher"
+msgstr ""
+
+#: inc/kirki-customizer.php:587
+msgid "Facebook Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:589
+#: template-parts/footer/footer-2.php:13
+#: template-parts/header/header-1.php:22
+#: template-parts/header/header-2.php:22
+msgid "https://facebook.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:603
+msgid "Dribble Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:605
+#: template-parts/footer/footer-2.php:14
+msgid "https://dribble.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:619
+msgid "Instagram Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:621
+#: template-parts/footer/footer-2.php:15
+#: template-parts/header/header-1.php:24
+#: template-parts/header/header-2.php:24
+msgid "https://instagram.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:635
+msgid "Youtube Url"
+msgstr ""
+
+#: inc/kirki-customizer.php:637
+#: template-parts/footer/footer-2.php:16
+#: template-parts/header/header-1.php:26
+#: template-parts/header/header-2.php:26
+msgid "https://youtube.com"
+msgstr ""
+
+#: inc/kirki-customizer.php:651
+msgid "Copyright"
+msgstr ""
+
+#: inc/kirki-customizer.php:653
+msgid "Copyright &copy; 2024 nextdestina. All Rights Reserved"
+msgstr ""
+
+#: inc/kirki-customizer.php:668
+#: inc/kirki-customizer.php:669
+msgid "404 Image."
+msgstr ""
+
+#: inc/kirki-customizer.php:675
+msgid "Not Found Title"
+msgstr ""
+
+#: inc/kirki-customizer.php:677
+msgid "Page not found"
+msgstr ""
+
+#: inc/kirki-customizer.php:683
+msgid "404 Description Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:685
+msgid "Oops! The page you are looking for does not exist. It might have been moved or deleted"
+msgstr ""
+
+#: inc/kirki-customizer.php:691
+msgid "404 Link Text"
+msgstr ""
+
+#: inc/kirki-customizer.php:709
+msgid "Primary Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:710
+msgid "This is a primary color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:720
+msgid "Text Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:721
+msgid "This is a text color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:731
+msgid "Black Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:732
+msgid "This is a black color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:742
+msgid "White Color"
+msgstr ""
+
+#: inc/kirki-customizer.php:743
+msgid "This is a white color control."
+msgstr ""
+
+#: inc/kirki-customizer.php:761
+msgid "Preloader On/Off"
+msgstr ""
+
+#: inc/kirki-customizer.php:774
+msgid "Preloader Code"
+msgstr ""
+
+#: inc/kirki-customizer.php:775
+msgid "Please write your preloader html code"
+msgstr ""
+
+#: inc/template-functions.php:40
+msgid "Tags: "
+msgstr ""
+
+#: inc/template-functions.php:78
+msgid "Image Alt Text"
+msgstr ""
+
+#: inc/template-helper.php:55
+#: inc/template-helper.php:67
+#: inc/template-helper.php:82
+msgid "logo"
+msgstr ""
+
+#: inc/template-helper.php:101
+msgid "Footer logo"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Page Sidebar"
+msgstr ""
+
+#: template-parts/content-none.php:16
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:22
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\" class=\"admin-post\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:33
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:39
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:6
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-page.php:10
+msgid "Page"
+msgstr ""
+
+#: template-parts/content-tour.php:70
+msgid "Starting From"
+msgstr ""
+
+#: template-parts/footer/footer-1.php:90
+msgid "Go To Top"
+msgstr ""
+
+#: template-parts/header/header-1.php:23
+#: template-parts/header/header-2.php:23
+msgid "https://pinterest.com"
+msgstr ""
+
+#: template-parts/header/header-1.php:25
+#: template-parts/header/header-2.php:25
+msgid "https://twitter.com"
+msgstr ""
+
+#: template-parts/header/header-1.php:65
+#: template-parts/header/header-2.php:66
+msgid "Dashboard"
+msgstr ""

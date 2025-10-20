@@ -1,0 +1,46 @@
+
+#nextdestina_post_format_fields {
+    transition: all 0.2s ease-in-out;
+}
+.nextdestina-field {
+    display: none;
+    margin-bottom: 15px;
+}
+#nextdestina-gallery-container {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.gallery-thumb {
+    position: relative;
+    display: inline-block;
+}
+.gallery-thumb img {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+.gallery-thumb .remove-image {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #f44336;
+    color: #fff;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 14px;
+    text-align: center;
+    line-height: 18px;
+    cursor: pointer;
+}
+.gallery-thumb .remove-image:hover {
+    background: #d32f2f;
+}
+.gallery-thumb .remove-image .dashicons{
+    font-size: 14px;
+    line-height: 18px;
+}
